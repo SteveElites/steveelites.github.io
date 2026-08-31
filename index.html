@@ -1,325 +1,845 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MARANATHA</title>
-    <link rel="stylesheet" href="main.css">
-    
-</head>
-<body>
-    <div class="wrapper">
-        <div class="profile">
-            <h1>Stephen  Maranatha Asiedu</h1>
-            <div class="dp">
-                <img src="me.jpg" alt="Maranatha">
-            </div>
-            <div class="position">
-                <p>
-                    - PhD Candidate at <a href="https://kcl.ac.uk" target="_blank"> King's College London  </a>  <br>
-                    - Visiting Researcher at <a href="https://imperial.ac.uk" target="_blank"> Imperial College London  </a>  <br>
-                    - Former Teaching Assistant <span class="hash-link"><a target = "_blank" href="https://www.knust.edu.gh">@KNUST</a> </span>
-                    <br> 
-                </p>
-            </div>
-            
-            <div class="social">
-                 <br>   
-                Email: stephen.asiedu@kcl.ac.uk <br> <br>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stephen Maranatha Asiedu</title>
+    <meta
+      name="description"
+      content="Stephen Maranatha Asiedu — mathematician and causal machine learning researcher at King's College London. Causal discovery, high-dimensional statistical inference, trustworthy ML."
+    />
+    <meta name="author" content="Stephen Maranatha Asiedu" />
 
-                <a target="_blank" href="https://twitter.com/AsieduMaranatha">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" class="bi bi-twitter" viewBox="0 0 16 16">
-                    <path d="M5.026 15c6.038 0 9.341-5.003 9.341-9.334 0-.14 0-.282-.006-.422A6.685 6.685 0 0 0 16 3.542a6.658 6.658 0 0 1-1.889.518 3.301 3.301 0 0 0 1.447-1.817 6.533 6.533 0 0 1-2.087.793A3.286 3.286 0 0 0 7.875 6.03a9.325 9.325 0 0 1-6.767-3.429 3.289 3.289 0 0 0 1.018 4.382A3.323 3.323 0 0 1 .64 6.575v.045a3.288 3.288 0 0 0 2.632 3.218 3.203 3.203 0 0 1-.865.115 3.23 3.23 0 0 1-.614-.057 3.283 3.283 0 0 0 3.067 2.277A6.588 6.588 0 0 1 .78 13.58a6.32 6.32 0 0 1-.78-.045A9.344 9.344 0 0 0 5.026 15z"/>
-                </svg> 
-                <a target="_blank" href="https://www.linkedin.com/in/stephen-asiedu-maranatha/">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" class="bi bi-linkedin" viewBox="0 0 16 16">
-                        <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"/>
-                      </svg>
-                </a>
-                </a><a target="_blank" href="https://www.facebook.com/stephen.asiedumanganatha">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" class="bi bi-facebook" viewBox="0 0 16 16">
-                    <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951z"/>
-                </svg>
-                </a>
-                <a href="https://github.com/steveelites">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" class="bi bi-github" viewBox="0 0 16 16">
-                        <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
-                      </svg>
-                </a>
-                
-                
-            </div>
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Stephen Maranatha Asiedu" />
+    <meta
+      property="og:description"
+      content="Mathematician and causal machine learning researcher. PhD, King's College London · UKRI Safe & Trusted AI · Visiting researcher, Imperial College London."
+    />
+    <meta property="og:image" content="https://steveelites.github.io/me.jpg" />
+    <meta property="og:url" content="https://steveelites.github.io" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='25' x='3' font-size='26' fill='%237ea8ff'%3E%E2%88%B4%3C/text%3E%3C/svg%3E"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.11/katex.min.css"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="main.css" />
+  </head>
+  <body>
+    <!-- ============================== NAV RAIL ============================== -->
+    <aside class="rail" id="rail">
+      <a class="rail__brand" href="#top">
+        <span class="rail__mark">∴</span> Stephen Asiedu
+      </a>
+      <button class="railtoggle" id="railtoggle" aria-label="Toggle navigation">
+        ☰
+      </button>
+
+      <nav class="rail__nav" id="railnav">
+        <a href="#about"><span class="idx">01</span> About</a>
+        <a href="#research"><span class="idx">02</span> Research</a>
+        <a href="#publications"><span class="idx">03</span> Publications</a>
+        <a href="#teaching"><span class="idx">04</span> Teaching</a>
+        <a href="#experience"><span class="idx">05</span> Experience</a>
+        <a href="#honours"><span class="idx">06</span> Honours &amp; service</a>
+        <a href="#beyond"><span class="idx">07</span> Beyond research</a>
+        <a href="#contact"><span class="idx">08</span> Contact</a>
+      </nav>
+
+      <div class="rail__foot">
+        <div class="rail__links">
+          <a
+            href="https://github.com/steveelites"
+            target="_blank"
+            rel="noopener"
+            >GitHub</a
+          >
+          <a
+            href="https://www.linkedin.com/in/stephen-asiedu-maranatha/"
+            target="_blank"
+            rel="noopener"
+            >LinkedIn</a
+          >
+          <a
+            href="https://arxiv.org/abs/2607.04527"
+            target="_blank"
+            rel="noopener"
+            >arXiv</a
+          >
+        </div>
+        <a
+          class="rail__cv"
+          href="StephenAsiedu.pdf"
+          target="_blank"
+          rel="noopener"
+          >Curriculum Vitae ↗</a
+        >
+        <div class="rail__stamp">London · updated Aug 2026</div>
+      </div>
+    </aside>
+
+    <div class="main" id="top">
+      <!-- ============================== HERO ============================== -->
+      <header class="hero">
+        <div class="hero__fx" aria-hidden="true">
+          <div class="fx-glyphs" id="glyphField"></div>
+
+          <svg class="fx-dag" id="dag" viewBox="0 0 420 340" fill="none">
+            <path class="edge" d="M64,262 C120,240 150,200 176,166" />
+            <path class="edge" d="M64,78 C120,110 150,140 176,166" />
+            <path class="edge" d="M176,44 C176,90 176,120 176,150" />
+            <path class="edge" d="M196,160 C250,140 280,110 316,80" />
+            <path class="edge" d="M196,178 C250,200 286,230 322,252" />
+            <path class="edge" d="M332,92 C360,120 372,140 388,166" />
+            <path class="edge" d="M338,244 C362,220 374,196 390,174" />
+            <path class="edge" d="M188,40 C240,52 286,64 322,74" />
+
+            <g class="nodes">
+              <circle class="halo" cx="64" cy="78" r="6" />
+              <circle class="halo" cx="64" cy="262" r="6" />
+              <circle class="halo" cx="176" cy="40" r="6" />
+              <circle class="halo" cx="176" cy="158" r="6" />
+              <circle class="halo" cx="326" cy="78" r="6" />
+              <circle class="halo" cx="330" cy="252" r="6" />
+              <circle class="halo" cx="392" cy="170" r="6" />
+
+              <circle class="node" cx="64" cy="78" r="6" />
+              <circle class="node" cx="64" cy="262" r="6" />
+              <circle class="node" cx="176" cy="40" r="6" />
+              <circle class="node" cx="176" cy="158" r="6" />
+              <circle class="node" cx="326" cy="78" r="6" />
+              <circle class="node" cx="330" cy="252" r="6" />
+              <circle class="node" cx="392" cy="170" r="6" />
+            </g>
+          </svg>
+
+          <div class="shape shape--ring" data-depth="14"></div>
+          <div class="shape shape--tri" data-depth="26">
+            <svg viewBox="0 0 100 100">
+              <polygon
+                points="50,6 94,90 6,90"
+                fill="none"
+                stroke="#63dcc0"
+                stroke-width="1"
+              />
+            </svg>
+          </div>
+          <div class="shape shape--dots" data-depth="20"></div>
+          <div class="shape shape--arc" data-depth="10"></div>
         </div>
 
-
-
-
-        <div class="details">
-            <h1 class="quote">
-                <p>
-                    Causality is not a property of the world, but a way of making sense of the world.
-                </p> 
-            </h1>
-            <h2>About</h2>
-            <p>
-                I am a Postgraduate Research Student at King's College London, UK, passionate about explorations using Machine Learning to solve real world problems.
-                I am a member of the King's  <a href="https://www.kcl.ac.uk/research/dai"> Distributed AI</a>  group, aligned with the UKRI Centre for Doctoral Training in 
-                <a href="https://safeandtrustedai.org/person/stephen-maranatha-asiedu/" target="_blank">Safe and Trusted AI (STAI CDT)</a> . <br> <br>
-                
-                My research focuses on developing causal machine learning methods to analyze complex biomolecular data. 
-                I aim to uncover how genes and molecular pathways interact to drive biological processes, 
-                with applications in predictive healthcare, stratified medicine, and biomarker discovery. I am primarily supervised by <a target="_blank" href="https://dswatson.github.io">David Watson</a>
+        <div class="container hero__inner">
+          <div>
+            <p class="hero__eyebrow">
+              Mathematician &nbsp;·&nbsp;
+              <b>causal machine learning researcher</b>
             </p>
-            <h2>Interests</h2>
-            <ul>
-                <li>Causal Machine Learning </li>
-                <li>Bioinformatics </li>
-                <li>Mathematics</li>
-
-            </ul>
-            <h2>NEWS</h2>
-           <div class="news news3">
-                <p>
-                    I successfully <span> passed my PhD upgrade </span>  on July, 2025. My research proposal was approved to continue with my PhD studies.
-                    <br> <br>
-                    <h4>&#127881; &#127881;</h4>
-                    <br><a target="_blank" href="https://www.linkedin.com/feed/update/urn:li:activity:7355714939086348291/">Read more on Linkedin</a>
-                </p>
-           </div> 
-            <div class="news news4">
-                <p>
-                    <span> My paper</span>  was accepted and I presented it at the 2025 International Conference on Learning Representations (ICLR)
-                    ML for Genomics Exploration Workshop (MLGenX) in Singapore.
-                    <br> <br>
-                    <h4>Paper Title:</h4>  Multi-omic Causal Discovery using Genotypes and Gene Expression.
-                    <br><a target="_blank" href="https://arxiv.org/abs/2505.15866">Link to paper on arxiv</a>
-                </p>
-           </div> 
-           <div class="news">
-                <p>
-                    <span> My Research Abstract was accepted</span>  to be presented at the 2022 Ghana Data Science
-                    Summit (IndabaX) in Accra Ghana.
-                    <br> <br>
-                    <h4>Poster Title:</h4>  Optimizing Time Spent in Road Traffic Via the Use of Smart Traffic Lights.
-                    <br><a target="_blank" href="https://www.indabaxghana.com/papers">Read more on IndabaX Ghana's papers webpage</a>
-                </p>
-           </div> 
-
-           <div class="news news1">
-            <p>
-                <span>I was awarded the Google Travel Grant</span> at <a target="_blank" href="https://www.indabaxghana.com">IndabaX Ghana</a>  - Ghana Data Science Summit 2022
-                <br> 
-                This was during an event held at <a target="_blank" href="https://acity.edu.gh/">Academic City University College</a>  in Accra, Ghana.
+            <h1>Stephen Maranatha<br /><span class="grad">Asiedu</span></h1>
+            <p class="hero__lead">
+              I design machine-learning methods that are
+              <strong>provably correct</strong>,
+              <strong>computationally scalable</strong>, and
+              <strong>explainable enough to trust</strong> — mostly at the
+              intersection of causal inference and high-dimensional statistics.
+              PhD researcher at <strong>King's College London</strong> (UKRI
+              Safe &amp; Trusted AI), visiting researcher at
+              <strong>Imperial College London</strong>, and a mathematician by
+              training.
             </p>
-            </div> 
-
-            <div class="news news2">
-                <p>
-                    <span> My Team won the Best in Show</span> at the CodeDay event organised in Ghana, KNUST - Kumasi.
-                    
-                    <br> <br>
-                    <h4>Project:</h4> Won with a shooting game built over 24 hours.
-                    <br><a target="_blank" href="https://www.codeday.org">Read about CodeDay</a>
-                </p>
-           </div> 
-
-
-            <h2>Education</h2>
-
-            <div class="stage">
-                <div class="logo">
-                    <img src="./kcl.svg" alt="logo" width="60">
-                </div>
-                <div class="stagetext">
-                    <div class="main-topic">
-                        <p>
-                            King's College London
-                        </p>
-                    </div>
-                    <div class="duration">
-                        <p> February 2024 - January 2028</p>
-                    </div>
-                    <div class="location">
-                        <p>London, United Kingdom</p>
-                    </div>
-                    <div class="achievements">
-                        <span>Degree:</span> <strong> PhD Computer Science</strong> 
-                    </div>
-                    <div class="skills">
-                        <span>Research: </span> Causal Machine Learning for Biomolecular Systems.
-
-                    </div>
-                </div>
+            <p class="hero__eq">
+              <span
+                data-tex="\text{data} \;\longrightarrow\; \text{structure} \;\longrightarrow\; \text{understanding}"
+              ></span>
+            </p>
+            <div class="hero__cta">
+              <a
+                class="btn btn--solid"
+                href="StephenAsiedu.pdf"
+                target="_blank"
+                rel="noopener"
+                >View CV</a
+              >
+              <a class="btn" href="#research">Research</a>
+              <a class="btn" href="#contact">Get in touch</a>
             </div>
-
-            <hr>
-            <div class="stage">
-                <div class="logo">
-                    <img src="./knust.jpg" alt="logo" height="60">
-                </div>
-                <div class="stagetext">
-                    <div class="main-topic">
-                        <p>
-                            Kwame Nkrumah University of Science and Technology (KNUST)
-                        </p>
-                    </div>
-                    <div class="duration">
-                        <p> September 2018 - August 2022</p>
-                    </div>
-                    <div class="location">
-                        <p>Kumasi, Ghana, West Africa.</p>
-                    </div>
-                    <div class="achievements">
-                        <span>Degree:</span> <strong> BSc Mathematics [First Class Honors]</strong> 
-                    </div>
-                    <div class="skills">
-                        <span>Some courses: </span> Differential & Integral Equations, Optimization, Scientific Computing, Algebra, Topology, etc.
-
-                    </div>
-                </div>
+            <div class="hero__facts">
+              <span>Kumasi → London</span>
+              <span>First Class, KNUST</span>
+              <span>Lecturer, Solent University</span>
             </div>
+          </div>
 
-            <hr>
-
-
-
-            <h2>Work Experience</h2>
-
-
-
-            <div class="stage">
-                <div class="logo">
-                    <img src="./knust.jpg" alt="logo" height="60">
-                </div>
-                <div class="stagetext">
-                    <div class="main-topic">
-                        <p>
-                            Teaching Assistant (National Service Personnel)
-                        </p>
-                    </div>
-                    <div class="role">
-                        <p>
-                            Kwame Nkrumah University of Science and Technology (KNUST)
-                        </p>
-                    </div>
-                    <div class="duration">
-                        <p> November 2022 - present</p>
-                    </div>
-                    <div class="location">
-                        <p>Kumasi, Ghana, West Africa.</p>
-                    </div>
-                    <div class="achievements">
-                        <span>Achievement:</span> Teaching Assistant for Numerical Analysis and Differential Equations for Undergraduate
-                    </div>
-                    <div class="skills">
-                        <span>Skills: </span> Teaching, Machine Learning, NginX, PostgreSQL, Drupal, Scientific Computing, Python.
-
-                    </div>
-                </div>
-            </div>
-
-            <hr>
-
-
-            <div class="stage">
-                <div class="logo">
-                    <img src="./yec.jpg" alt="logo" width="60">
-                </div>
-                <div class="stagetext">
-                    <div class="main-topic">
-                        <p>
-                            Advisory Board Member for Ashanti Region, Ghana.
-                        </p>
-                    </div>
-                    <div class="role">
-                        <p>
-                            Youth Engagement Center (Ghana Library Authorithy)
-                        </p>
-                    </div>
-                    <div class="duration">
-                        <p> June 2022 - present</p>
-                    </div>
-                    <div class="location">
-                        <p>Ashanti Region, Ghana.</p>
-                    </div>
-                    <div class="achievements">
-                        <span>Achievement:</span> Advised and organised youth centered entrepreneural and or tech skills developments
-                        seminars with funding from UNICEF
-                    </div>
-                    <div class="skills">
-                        <span>Skills: </span> Leadership, Budgetting, Entrepreneurship, Coaching, Advisor.
-
-                    </div>
-                </div>
-            </div>
-
-            <hr>
-
-
-            <div class="stage">
-                <div class="logo">
-                    <img src="./werld.png" alt="logo" height="60">
-                </div>
-                <div class="stagetext">
-                    <div class="main-topic">
-                        <p>
-                            Software Developer (Web) & Research Assistant
-                        </p>
-                    </div>
-                    <div class="role">
-                        <p>
-                            Werld Analytics
-                        </p>
-                    </div>
-                    <div class="duration">
-                        <p> October 2021 - present</p>
-                    </div>
-                    <div class="location">
-                        <p>Kumasi, Ghana, West Africa.</p>
-                    </div>
-                    <div class="achievements">
-                        <span>Achievement:</span> Developed stunning Websites for companies and assisted in the documentation of reserches by clients
-                    </div>
-                    <div class="skills">
-                        <span>Skills: </span> Data Analysis, Python, R, React, HTML, CSS, JavaScript, Django, LaTex, etc.
-
-                    </div>
-                </div>
-            </div>
-
-
-
-
-
-
-
-            
-
-            <h2>Personal & Hobbies</h2>
-            <div class="award">
-                <p>
-                    I am a Christian, I host a solo podcast called <a href="https://bit.ly/pc-listen"> Personal Christianity.</a> 
-                    
-                    In my free time, I love to compose Poems and Music. I love to produce Design
-                    and I'm a true fan of Art especially Nature's very own Crafted Beauty. I enjoy knowing more about History.
-                </p>
-            </div>
-
-            
+          <div class="hero__photo">
+            <img src="me.jpg" alt="Stephen Maranatha Asiedu" loading="eager" />
+          </div>
         </div>
+      </header>
+
+      <div class="container">
+        <!-- ============================== ABOUT ============================== -->
+        <section class="sec reveal" id="about">
+          <div class="sec__label">01 — About</div>
+          <h2>Structure is how I make sense of things.</h2>
+          <div class="prose">
+            <p>
+              I came to machine learning through mathematics. I read Mathematics
+              at <strong>KNUST</strong> in Ghana, graduating top of my class,
+              and the habits stuck: I want methods with guarantees, arguments
+              that close, and results that survive a hard simulation study.
+            </p>
+            <p>
+              Today I'm a PhD researcher in
+              <a
+                href="https://www.kcl.ac.uk/research/dai"
+                target="_blank"
+                rel="noopener"
+                >King's College London's Distributed AI group</a
+              >, aligned with the UKRI Centre for Doctoral Training in
+              <a
+                href="https://safeandtrustedai.org/person/stephen-maranatha-asiedu/"
+                target="_blank"
+                rel="noopener"
+                >Safe &amp; Trusted AI</a
+              >, a visiting researcher at Imperial, and supervised by
+              <a
+                href="https://dswatson.github.io"
+                target="_blank"
+                rel="noopener"
+                >David Watson</a
+              >. My research asks how far we can push
+              <strong>causal machine learning</strong> — recovering cause and
+              effect from observational data — while keeping it scalable and
+              interpretable enough for science and the clinic.
+            </p>
+            <p>
+              Outside research I lecture at <strong>Solent University</strong>,
+              tutor computer science and mathematics, and spend my own time on
+              music, writing, and design. I care about explaining hard ideas
+              simply — in a lecture theatre or on a page.
+            </p>
+          </div>
+        </section>
+
+        <!-- ============================== RESEARCH ============================== -->
+        <section class="sec reveal" id="research">
+          <div class="sec__label">02 — Research</div>
+          <h2>Four threads, one question: what is actually causing what?</h2>
+          <div class="grid-2">
+            <div class="card">
+              <svg
+                class="card__ico"
+                viewBox="0 0 40 40"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+              >
+                <circle cx="8" cy="20" r="4" />
+                <circle cx="32" cy="9" r="4" />
+                <circle cx="32" cy="31" r="4" />
+                <path d="M12 18 L28 10 M12 22 L28 30" />
+              </svg>
+              <h3>Causal discovery &amp; structure learning</h3>
+              <p>
+                Constraint-based algorithms that recover causal graphs from
+                data, with proofs of soundness and completeness — and complexity
+                low enough to actually run.
+              </p>
+            </div>
+            <div class="card">
+              <svg
+                class="card__ico"
+                viewBox="0 0 40 40"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+              >
+                <path d="M6 30 L14 18 L22 24 L34 8" />
+                <path d="M6 8 V32 H34" />
+              </svg>
+              <h3>High-dimensional statistical inference</h3>
+              <p>
+                Conditional-independence and hypothesis testing,
+                multiple-testing correction, and Monte Carlo study design in the
+                regime where variables vastly outnumber samples.
+              </p>
+            </div>
+            <div class="card">
+              <svg
+                class="card__ico"
+                viewBox="0 0 40 40"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+              >
+                <path
+                  d="M20 5 L33 11 V21 C33 29 27 34 20 36 C13 34 7 29 7 21 V11 Z"
+                />
+                <path d="M15 20 l4 4 l7 -8" />
+              </svg>
+              <h3>Trustworthy &amp; explainable ML</h3>
+              <p>
+                Treating interpretability and auditability as requirements, not
+                decoration — so a model's claims can be checked by the scientist
+                relying on them.
+              </p>
+            </div>
+            <div class="card">
+              <svg
+                class="card__ico"
+                viewBox="0 0 40 40"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+              >
+                <path d="M13 6 C22 14 22 26 13 34 M27 6 C18 14 18 26 27 34" />
+                <path d="M13 10 H27 M12 20 H28 M13 30 H27" />
+              </svg>
+              <h3>Applications: genomics &amp; precision medicine</h3>
+              <p>
+                Resolving direction between genetic variants and molecular
+                traits — the setting for my current work — toward biomarker
+                discovery and stratified medicine.
+              </p>
+            </div>
+          </div>
+
+          <p
+            class="note"
+            style="
+              margin-top: 1.8rem;
+              margin-bottom: 0.8rem;
+              color: var(--fg-muted);
+            "
+          >
+            Methods I work in day to day:
+          </p>
+          <div class="tags">
+            <span class="tag">Causal inference</span>
+            <span class="tag">Conditional-independence testing</span>
+            <span class="tag">Monte Carlo simulation studies</span>
+            <span class="tag">Multiple-testing correction</span>
+            <span class="tag">Regression</span>
+            <span class="tag">Convex &amp; combinatorial optimisation</span>
+            <span class="tag">Numerical methods</span>
+            <span class="tag">Complexity analysis</span>
+            <span class="tag">HPC · SLURM</span>
+            <span class="tag">R</span>
+            <span class="tag">Python — numpy / pandas / scikit-learn</span>
+            <span class="tag">MATLAB · SQL · Bash</span>
+          </div>
+        </section>
+
+        <!-- ============================== PUBLICATIONS ============================== -->
+        <section class="sec reveal" id="publications">
+          <div class="sec__label">03 — Publications</div>
+          <h2>Selected research</h2>
+
+          <article class="pub">
+            <div class="pub__venue">
+              Preprint &nbsp;·&nbsp;
+              <span class="muted">under review, Bioinformatics (2026)</span>
+            </div>
+            <h3>
+              Causal ASCEND: Scalable Two-Tier Causal Discovery on
+              High-Dimensional Data
+            </h3>
+            <p class="pub__authors"><b>Stephen Asiedu</b>, David Watson</p>
+            <p>
+              Exploits the tiered structure of biological systems — upstream
+              regulators flowing to downstream effects — to run causal discovery
+              at genome scale. By maintaining dynamically updated ancestral
+              conditioning sets it reaches polynomial-time complexity where
+              classical methods blow up exponentially. Validated over an
+              81-condition simulation grid (n up to 131,072) with paired
+              Wilcoxon signed-rank tests and Benjamini–Hochberg correction;
+              27×–5,297× runtime speedups over the state-of-the-art baseline.
+            </p>
+            <div class="pub__meta">
+              <span class="chip" data-tex="p \gg n"></span>
+              <span class="chip" data-tex="\text{poly}(p)\ \text{time}"></span>
+              <span class="chip">soundness · completeness</span>
+              <span class="chip">27×–5,297× faster</span>
+            </div>
+            <div class="pub__links">
+              <a
+                href="https://arxiv.org/abs/2607.04527"
+                target="_blank"
+                rel="noopener"
+                >arXiv:2607.04527</a
+              >
+            </div>
+          </article>
+
+          <article class="pub">
+            <div class="pub__venue">
+              ICLR 2025 Workshop &nbsp;·&nbsp;
+              <span class="muted">MLGenX, Singapore</span>
+            </div>
+            <h3>
+              Multi-Omic Causal Discovery using Genotypes and Gene Expression
+            </h3>
+            <p class="pub__authors"><b>Stephen Asiedu</b>, David Watson</p>
+            <p>
+              GENESIS uses genotypes as fixed causal anchors — variables that
+              precede expression in the causal order — to give classical causal
+              discovery a principled head start, iteratively classifying
+              relationships as direct, indirect or non-causal through
+              independence testing while handling latent confounding. Provably
+              sound, with
+              <span data-tex="\mathcal{O}(d_Z\, d_X^{2})"></span> complexity;
+              benchmarked against FCI and GES.
+            </p>
+            <div class="pub__meta">
+              <span class="chip" data-tex="\mathcal{O}(d_Z\, d_X^{2})"></span>
+              <span class="chip">constraint-based</span>
+              <span class="chip">vs. FCI, GES</span>
+            </div>
+            <div class="pub__links">
+              <a
+                href="https://arxiv.org/abs/2505.15866"
+                target="_blank"
+                rel="noopener"
+                >arXiv:2505.15866</a
+              >
+            </div>
+          </article>
+
+          <article class="pub">
+            <div class="pub__venue">
+              Undergraduate research (KNUST) &nbsp;·&nbsp;
+              <span class="muted">Ghana Data Science Summit — IndabaX, Accra, 2022</span>
+            </div>
+            <h3>
+              Real-Time Traffic Density Estimation for Dynamic Traffic Lights
+            </h3>
+            <p class="pub__authors"><b>Stephen Asiedu</b> — Undergraduate Research Experience for Mathematics Students</p>
+            <p>
+              My first research project: using machine learning for road-user
+              tracking and live density estimation from traffic camera feeds,
+              then feeding those estimates into adaptive signal timings to cut
+              waiting time at intersections. Implemented in Python. Selected for
+              presentation at IndabaX Ghana 2022, and the work earned a Google
+              Travel Grant.
+            </p>
+            <div class="pub__meta">
+              <span class="chip">Python</span>
+              <span class="chip">object tracking · density estimation</span>
+              <span class="chip">adaptive control</span>
+            </div>
+            <div class="pub__links">
+              <a
+                href="https://www.indabaxghana.com/papers"
+                target="_blank"
+                rel="noopener"
+                >IndabaX Ghana papers</a
+              >
+            </div>
+          </article>
+        </section>
+
+        <!-- ============================== TEACHING ============================== -->
+        <section class="sec reveal" id="teaching">
+          <div class="sec__label">04 — Teaching</div>
+          <h2>I teach as much as I research.</h2>
+          <div class="prose" style="margin-bottom: 1.4rem">
+            <p>
+              Machine learning, mathematics and computer science, from
+              first-year undergraduates to A-level students.
+            </p>
+          </div>
+          <ul class="bullets">
+            <li>
+              <b>Lecturer, Solent University London</b> (QA Higher Education) —
+              machine learning, mathematics and statistics for undergraduate
+              cohorts. <em>Jul 2025 – present.</em>
+            </li>
+            <li>
+              <b>Scholars Programme tutor, The Brilliant Club</b> — designed and
+              delivered Key Stage 3 &amp; 4 computer-science courses across four
+              London schools. <em>2024–2025.</em>
+            </li>
+            <li>
+              <b>A-level AQA Computer Science tutor</b>, Upward Tuition —
+              one-to-one exam preparation. <em>2024 – present.</em>
+            </li>
+            <li>
+              <b>Research &amp; Teaching Assistant, KNUST</b> — calculus,
+              differential equations, scientific and high-performance computing.
+              <em>2022–2023.</em>
+            </li>
+          </ul>
+        </section>
+
+        <!-- ============================== EXPERIENCE ============================== -->
+        <section class="sec reveal" id="experience">
+          <div class="sec__label">05 — Experience</div>
+          <h2>Timeline</h2>
+          <div class="tl">
+            <div class="tl__row">
+              <div>
+                <div class="tl__role">Lecturer</div>
+                <div class="tl__org">
+                  Solent University, London (QA Higher Education)
+                </div>
+                <div class="tl__note">
+                  Machine learning, mathematics &amp; statistics — alongside
+                  doctoral research.
+                </div>
+              </div>
+              <div class="tl__date">Jul 2025 — present</div>
+            </div>
+            <div class="tl__row">
+              <div>
+                <div class="tl__role">PhD Researcher, Computer Science</div>
+                <div class="tl__org">
+                  King's College London — Distributed AI · UKRI Safe &amp;
+                  Trusted AI CDT
+                </div>
+                <div class="tl__note">
+                  Visiting researcher, Imperial College London (Nov 2024 –
+                  present).
+                </div>
+              </div>
+              <div class="tl__date">Feb 2024 — Dec 2027</div>
+            </div>
+            <div class="tl__row">
+              <div>
+                <div class="tl__role">Software Developer</div>
+                <div class="tl__org">Adepts Ltd, Ghana</div>
+                <div class="tl__note">
+                  Production Python / PostgreSQL backend services on Linux.
+                </div>
+              </div>
+              <div class="tl__date">Oct 2023 — Jan 2024</div>
+            </div>
+            <div class="tl__row">
+              <div>
+                <div class="tl__role">Research &amp; Teaching Assistant</div>
+                <div class="tl__org">KNUST, Ghana</div>
+                <div class="tl__note">
+                  Calculus, differential equations, scientific &amp;
+                  high-performance computing.
+                </div>
+              </div>
+              <div class="tl__date">Nov 2022 — Oct 2023</div>
+            </div>
+            <div class="tl__row">
+              <div>
+                <div class="tl__role">Data Science Intern</div>
+                <div class="tl__org">Werld Analytics, Kumasi</div>
+                <div class="tl__note">
+                  Client dataset analysis and data-driven reporting for
+                  quantitative research.
+                </div>
+              </div>
+              <div class="tl__date">Nov 2021 — Feb 2022</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============================== HONOURS ============================== -->
+        <section class="sec reveal" id="honours">
+          <div class="sec__label">06 — Honours &amp; service</div>
+          <h2>Awards, review &amp; community</h2>
+
+          <p class="subhead">Awards</p>
+          <ul class="bullets">
+            <li>
+              <b>3rd place, Fetch.ai Hackathon</b> (Moderna × Imperial I-X), Dec
+              2024 — built the retrieval-augmented agent for a data-driven
+              vaccine-hesitancy tool.
+            </li>
+            <li>
+              <b>13th place, Deep Learning Indaba 2023</b> — ML for Genomics
+              Hackathon.
+            </li>
+            <li>
+              <b>Best in Show &amp; Most Collaborative Team</b>, CodeDay Kumasi,
+              2022.
+            </li>
+            <li>
+              <b>Google Travel Grant</b>, Ghana Data Science Summit (IndabaX)
+              2022 — awarded for research.
+            </li>
+            <li>
+              <b>GNPC Foundation Scholarship</b>, 2018–2022 — national merit
+              award.
+            </li>
+            <li>
+              <b>1st place</b>, KNUST Mathematics &amp; Statistics
+              interdepartmental quiz, 2020.
+            </li>
+          </ul>
+
+          <p class="subhead">Peer review</p>
+          <ul class="bullets">
+            <li>Reviewer, <b>NeurIPS</b> 2024 &amp; 2025.</li>
+            <li>Reviewer, <b>AISTATS</b> 2024.</li>
+          </ul>
+
+          <p class="subhead">Service &amp; community</p>
+          <ul class="bullets">
+            <li>
+              <b>Co-organiser, KCL Distributed AI research seminars</b> —
+              running the group's biweekly seminar series since Nov 2024.
+            </li>
+            <li>
+              <b>Aligned Doctoral Student, UKRI CDT in Safe &amp; Trusted AI</b>
+              — contributing to standards for safe, trustworthy AI research.
+            </li>
+            <li><b>Registrations volunteer</b>, Deep Learning Indaba 2023.</li>
+            <li>
+              <b>Mentor, Black Code Foundation</b> — training and mentoring web
+              developers, 2022.
+            </li>
+            <li>
+              <b>Mathematics teaching volunteer</b> — Ayeduase government
+              schools and the Kids &amp; Math Foundation, motivating young
+              people out of maths anxiety.
+            </li>
+            <li>
+              <b>Editor-in-Chief</b>, Association of Mathematics Students,
+              KNUST, 2020–2021.
+            </li>
+          </ul>
+        </section>
+
+        <!-- ============================== BEYOND ============================== -->
+        <section class="sec reveal" id="beyond">
+          <div class="sec__label">07 — Beyond research</div>
+          <h2>Off the clock</h2>
+          <div class="prose">
+            <p>
+              I'm a Christian and host a solo podcast,
+              <a href="https://bit.ly/pc-listen" target="_blank" rel="noopener"
+                >Personal Christianity</a
+              >. I am a creative: write poetry, love arts and compose music.
+            </p>
+          </div>
+        </section>
+
+        <!-- ============================== CONTACT ============================== -->
+        <section class="sec reveal contact" id="contact">
+          <div class="sec__label">08 — Contact</div>
+          <h2>
+            Open to <em>quant research</em> roles and research collaborations.
+          </h2>
+          <div class="contact__links">
+            <a href="mailto:stephen.asiedu@kcl.ac.uk"
+              >stephen.asiedu@kcl.ac.uk</a
+            >
+            <a href="StephenAsiedu.pdf" target="_blank" rel="noopener"
+              >Curriculum Vitae ↗</a
+            >
+            <a
+              href="https://www.linkedin.com/in/stephen-asiedu-maranatha/"
+              target="_blank"
+              rel="noopener"
+              >LinkedIn ↗</a
+            >
+            <a
+              href="https://github.com/steveelites"
+              target="_blank"
+              rel="noopener"
+              >GitHub ↗</a
+            >
+            <a
+              href="https://twitter.com/AsieduMaranatha"
+              target="_blank"
+              rel="noopener"
+              >Twitter ↗</a
+            >
+          </div>
+        </section>
+      </div>
     </div>
 
     <footer>
-        <div class="">
-            Email: <a target="_blank" style="color: white;" href="mailto:stephen.asiedu@kcl.ac.uk">stephen.asiedu@kcl.ac.uk</a> 
-        </div>
-        <div class="">
-            Office: Bush House, 30 Aldwych, London, WCB 4BG. BH (N) 6.07
-        </div>
-        <div class="" style="opacity: 60%;">
-            Last updated August, 2025
-        </div>
+      <span>Bush House, 30 Aldwych, London WC2B 4BG</span>
+      <span></span>
+      <span id="year"></span>
     </footer>
-</body>
+
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.11/katex.min.js"
+      crossorigin="anonymous"
+    ></script>
+    <script>
+      (function () {
+        "use strict";
+        var reduced = window.matchMedia(
+          "(prefers-reduced-motion: reduce)",
+        ).matches;
+
+        /* ---- KaTeX ---- */
+        if (typeof katex !== "undefined") {
+          document.querySelectorAll("[data-tex]").forEach(function (el) {
+            try {
+              katex.render(el.getAttribute("data-tex"), el, {
+                throwOnError: false,
+              });
+            } catch (e) {
+              el.textContent = el.getAttribute("data-tex");
+            }
+          });
+        }
+
+        /* ---- glyph field ---- */
+        var field = document.getElementById("glyphField");
+        if (field) {
+          var glyphs = [
+            "∴",
+            "∇",
+            "⊥",
+            "∫",
+            "∑",
+            "∂",
+            "≺",
+            "⇒",
+            "→",
+            "↦",
+            "⇢",
+            "∈",
+            "∪",
+            "∩",
+            "≔",
+            "𝔼",
+            "∀",
+            "∃",
+            "≈",
+            "·",
+            "α",
+            "β",
+            "θ",
+            "λ",
+            "μ",
+            "σ",
+            "Σ",
+            "π",
+            "∞",
+            "√",
+            "≤",
+            "≥",
+            "∝",
+            "⊗",
+            "↝",
+            "⊨",
+          ];
+          var n = window.innerWidth < 720 ? 30 : 60;
+          var frag = document.createDocumentFragment();
+          for (var i = 0; i < n; i++) {
+            var s = document.createElement("span");
+            s.textContent = glyphs[Math.floor(Math.random() * glyphs.length)];
+            s.style.left = Math.random() * 100 + "%";
+            s.style.top = Math.random() * 100 + "%";
+            s.style.setProperty(
+              "--s",
+              (0.7 + Math.random() * 2.1).toFixed(2) + "rem",
+            );
+            s.style.opacity = (0.22 + Math.random() * 0.55).toFixed(2);
+            frag.appendChild(s);
+          }
+          field.appendChild(frag);
+        }
+
+        /* ---- cursor spotlight + parallax shapes + dag tilt ---- */
+        var hero = document.querySelector(".hero");
+        var shapes = Array.prototype.slice.call(
+          document.querySelectorAll(".shape"),
+        );
+        var dag = document.getElementById("dag");
+        if (hero && !reduced) {
+          hero.addEventListener("pointermove", function (e) {
+            var r = hero.getBoundingClientRect();
+            var x = (e.clientX - r.left) / r.width;
+            var y = (e.clientY - r.top) / r.height;
+            hero.style.setProperty("--mx", x * 100 + "%");
+            hero.style.setProperty("--my", y * 100 + "%");
+            var dx = x - 0.5,
+              dy = y - 0.5;
+            shapes.forEach(function (sh) {
+              var d = parseFloat(sh.getAttribute("data-depth")) || 12;
+              sh.style.transform =
+                "translate3d(" + dx * d + "px," + dy * d + "px,0)";
+            });
+            if (dag)
+              dag.style.transform =
+                "translateY(-50%) rotate(" + dx * 4 + "deg)";
+          });
+        }
+
+        /* ---- reveal ---- */
+        if ("IntersectionObserver" in window && !reduced) {
+          var io = new IntersectionObserver(
+            function (es) {
+              es.forEach(function (en) {
+                if (en.isIntersecting) {
+                  en.target.classList.add("is-in");
+                  io.unobserve(en.target);
+                }
+              });
+            },
+            { threshold: 0.12 },
+          );
+          document.querySelectorAll(".reveal").forEach(function (el) {
+            io.observe(el);
+          });
+        } else {
+          document.querySelectorAll(".reveal").forEach(function (el) {
+            el.classList.add("is-in");
+          });
+        }
+
+        /* ---- scroll-spy ---- */
+        var links = Array.prototype.slice.call(
+          document.querySelectorAll(".rail__nav a"),
+        );
+        var map = {};
+        links.forEach(function (a) {
+          map[a.getAttribute("href").slice(1)] = a;
+        });
+        var spy = new IntersectionObserver(
+          function (es) {
+            es.forEach(function (en) {
+              if (en.isIntersecting) {
+                links.forEach(function (l) {
+                  l.classList.remove("is-active");
+                });
+                if (map[en.target.id])
+                  map[en.target.id].classList.add("is-active");
+              }
+            });
+          },
+          { rootMargin: "-45% 0px -50% 0px" },
+        );
+        document.querySelectorAll("section[id]").forEach(function (s) {
+          spy.observe(s);
+        });
+
+        /* ---- mobile menu ---- */
+        var rail = document.getElementById("rail");
+        var toggle = document.getElementById("railtoggle");
+        if (toggle) {
+          toggle.addEventListener("click", function () {
+            rail.classList.toggle("is-open");
+          });
+          document
+            .getElementById("railnav")
+            .addEventListener("click", function (e) {
+              if (e.target.closest("a")) rail.classList.remove("is-open");
+            });
+        }
+
+        document.getElementById("year").textContent =
+          "© " + new Date().getFullYear();
+      })();
+    </script>
+  </body>
 </html>
