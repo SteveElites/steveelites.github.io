@@ -19,6 +19,37 @@
     <meta property="og:image" content="https://steveelites.github.io/me.jpg" />
     <meta property="og:url" content="https://steveelites.github.io" />
     <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://steveelites.github.io/" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Stephen Maranatha Asiedu",
+        "url": "https://steveelites.github.io",
+        "image": "https://steveelites.github.io/me.jpg",
+        "jobTitle": "PhD Researcher in Statistical Inference & Causal Discovery",
+        "affiliation": [
+          { "@type": "CollegeOrUniversity", "name": "King's College London" },
+          { "@type": "CollegeOrUniversity", "name": "Imperial College London" }
+        ],
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Kwame Nkrumah University of Science and Technology"
+        },
+        "knowsAbout": [
+          "Causal discovery",
+          "Causal machine learning",
+          "Statistical inference",
+          "High-dimensional statistics"
+        ],
+        "sameAs": [
+          "https://github.com/steveelites",
+          "https://www.linkedin.com/in/stephen-asiedu-maranatha/",
+          "https://twitter.com/AsieduMaranatha"
+        ]
+      }
+    </script>
 
     <link
       rel="icon"
@@ -44,13 +75,15 @@
 
       <nav class="rail__nav" id="railnav">
         <a href="#about"><span class="idx">01</span> About</a>
-        <a href="#research"><span class="idx">02</span> Research</a>
-        <a href="#publications"><span class="idx">03</span> Publications</a>
-        <a href="#teaching"><span class="idx">04</span> Teaching</a>
-        <a href="#experience"><span class="idx">05</span> Experience</a>
-        <a href="#honours"><span class="idx">06</span> Honours &amp; service</a>
-        <a href="#beyond"><span class="idx">07</span> Beyond research</a>
-        <a href="#contact"><span class="idx">08</span> Contact</a>
+        <a href="#software"><span class="idx">02</span> Software</a>
+        <a href="#research"><span class="idx">03</span> Research</a>
+        <a href="#publications"><span class="idx">04</span> Publications</a>
+        <a href="#projects"><span class="idx">05</span> Projects</a>
+        <a href="#teaching"><span class="idx">06</span> Teaching</a>
+        <a href="#experience"><span class="idx">07</span> Experience</a>
+        <a href="#honours"><span class="idx">08</span> Honours &amp; service</a>
+        <a href="#beyond"><span class="idx">09</span> Beyond research</a>
+        <a href="#contact"><span class="idx">10</span> Contact</a>
       </nav>
 
       <div class="rail__foot">
@@ -73,6 +106,12 @@
             rel="noopener"
             >arXiv</a
           >
+          <a
+            href="https://bioconductor.org/packages/causalASCEND"
+            target="_blank"
+            rel="noopener"
+            >Bioconductor</a
+          >
         </div>
         <a
           class="rail__cv"
@@ -81,7 +120,7 @@
           rel="noopener"
           >Curriculum Vitae ↗</a
         >
-        <div class="rail__stamp">London · updated Aug 2026</div>
+        <div class="rail__stamp">London · updated Nov 2026</div>
       </div>
     </aside>
 
@@ -166,13 +205,14 @@
                 rel="noopener"
                 >View CV</a
               >
-              <a class="btn" href="#research">Research</a>
+              <a class="btn" href="#software">causalASCEND</a>
               <a class="btn" href="#contact">Get in touch</a>
             </div>
             <div class="hero__facts">
               <span>Kumasi → London</span>
               <span>First Class, KNUST</span>
-              <span>Lecturer, Solent University</span>
+              <span>causalASCEND on Bioconductor</span>
+              <span>Associate Lecturer, QA Higher Education</span>
             </div>
           </div>
 
@@ -219,17 +259,96 @@
               interpretable enough for science and the clinic.
             </p>
             <p>
-              Outside research I lecture at <strong>Solent University</strong>,
-              tutor computer science and mathematics, and spend my own time on
+              Outside research I am an Associate Lecturer at
+              <strong>QA Higher Education</strong>, teaching mathematics and data
+              science for Solent University London, Northumbria University London
+              and London Metropolitan University. I also tutor computer science and mathematics, and spend my own time on
               music, writing, and design. I care about explaining hard ideas
               simply — in a lecture theatre or on a page.
             </p>
           </div>
+
+          <div class="latest">
+            <p class="subhead">Latest</p>
+            <ul class="latest__list">
+              <li>
+                <span class="latest__date">Nov 2026</span>
+                <span><b>Causal ASCEND accepted at <i>Bioinformatics</i>.</b>
+                Our scalable two-tier causal discovery method is now
+                peer-reviewed. <a href="#publications">Read about the paper</a></span>
+              </li>
+              <li>
+                <span class="latest__date">2026</span>
+                <span><b>causalASCEND is on Bioconductor.</b> My R package
+                implementing the method passed Bioconductor review and is part
+                of release 3.24. <a href="#software">See the package</a></span>
+              </li>
+              <li>
+                <span class="latest__date">2026</span>
+                <span><b>G-Research Quant Challenge, Cambridge.</b> Placed 5th
+                of 25 teams.</span>
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- ============================== SOFTWARE ============================== -->
+        <section class="sec reveal" id="software">
+          <div class="sec__label">02 — Software</div>
+          <h2>I develop and maintain a Bioconductor package.</h2>
+
+          <article class="feature">
+            <div class="feature__top">
+              <span class="feature__badge">Bioconductor 3.24 &nbsp;·&nbsp; v1.0.0</span>
+              <span class="feature__role">Creator &amp; maintainer &nbsp;·&nbsp; R &nbsp;·&nbsp; GPL-3</span>
+            </div>
+            <h3>causalASCEND — scalable two-tier causal discovery for multi-omic data</h3>
+            <p>
+              I designed, built and maintain <strong>causalASCEND</strong>, the
+              open-source R implementation of my Causal ASCEND algorithm. It
+              passed Bioconductor's formal package review and is part of the
+              official release, so any researcher can install it with one
+              command and use it on real genomic data.
+            </p>
+            <ul class="bullets">
+              <li>
+                <b>What it does:</b> infers cause-before-effect relationships
+                among downstream molecular variables, such as gene expression,
+                when an upstream layer (genotypes or methylation sites) is known
+                to come first.
+              </li>
+              <li>
+                <b>Built for real workflows:</b> works directly with plain
+                matrices, <code>SummarizedExperiment</code> and
+                <code>MultiAssayExperiment</code> objects.
+              </li>
+              <li>
+                <b>Maintained end to end:</b> API design, documentation and
+                vignette, Bioconductor build checks, versioned releases and user
+                support.
+              </li>
+            </ul>
+            <pre class="code"><button class="code__copy" type="button" aria-label="Copy install command">Copy</button><code>if (!require("BiocManager", quietly = TRUE))
+    install.packages("BiocManager")
+BiocManager::install("causalASCEND")</code></pre>
+            <div class="pub__meta">
+              <span class="chip">R ≥ 4.6</span>
+              <span class="chip">network inference</span>
+              <span class="chip">SNP · transcriptomics</span>
+              <span class="chip">peer-reviewed package</span>
+            </div>
+            <div class="pub__links">
+              <a href="https://bioconductor.org/packages/causalASCEND" target="_blank" rel="noopener">Bioconductor page</a>
+              <a href="https://bioconductor.org/packages/release/bioc/vignettes/causalASCEND/inst/doc/causalASCEND.html" target="_blank" rel="noopener">Vignette</a>
+              <a href="https://github.com/SparkAILab/causalASCEND" target="_blank" rel="noopener">GitHub</a>
+              <a href="https://arxiv.org/abs/2607.04527" target="_blank" rel="noopener">Paper</a>
+            </div>
+          </article>
         </section>
 
         <!-- ============================== RESEARCH ============================== -->
         <section class="sec reveal" id="research">
-          <div class="sec__label">02 — Research</div>
+          <div class="sec__label">03 — Research</div>
           <h2>Four threads, one question: what is actually causing what?</h2>
           <div class="grid-2">
             <div class="card">
@@ -325,6 +444,9 @@
             <span class="tag">Conditional-independence testing</span>
             <span class="tag">Monte Carlo simulation studies</span>
             <span class="tag">Multiple-testing correction</span>
+            <span class="tag">Hypothesis testing</span>
+            <span class="tag">Time series</span>
+            <span class="tag">Deep learning · Transformers</span>
             <span class="tag">Regression</span>
             <span class="tag">Convex &amp; combinatorial optimisation</span>
             <span class="tag">Numerical methods</span>
@@ -333,18 +455,19 @@
             <span class="tag">R</span>
             <span class="tag">Python — numpy / pandas / scikit-learn</span>
             <span class="tag">MATLAB · SQL · Bash</span>
+            <span class="tag">Linux · Git · CUDA · PostgreSQL</span>
           </div>
         </section>
 
         <!-- ============================== PUBLICATIONS ============================== -->
         <section class="sec reveal" id="publications">
-          <div class="sec__label">03 — Publications</div>
+          <div class="sec__label">04 — Publications</div>
           <h2>Selected research</h2>
 
           <article class="pub">
             <div class="pub__venue">
-              Preprint &nbsp;·&nbsp;
-              <span class="muted">under review, Bioinformatics (2026)</span>
+              <i>Bioinformatics</i> (2026) &nbsp;·&nbsp;
+              <span class="muted">accepted</span>
             </div>
             <h3>
               Causal ASCEND: Scalable Two-Tier Causal Discovery on
@@ -359,20 +482,28 @@
               classical methods blow up exponentially. Validated over an
               81-condition simulation grid (n up to 131,072) with paired
               Wilcoxon signed-rank tests and Benjamini–Hochberg correction;
-              27×–5,297× runtime speedups over the state-of-the-art baseline.
+              27×–120× runtime speedups over the state-of-the-art baseline.
             </p>
             <div class="pub__meta">
               <span class="chip" data-tex="p \gg n"></span>
               <span class="chip" data-tex="\text{poly}(p)\ \text{time}"></span>
               <span class="chip">soundness · completeness</span>
-              <span class="chip">27×–5,297× faster</span>
+              <span class="chip">27×–120× faster</span>
             </div>
             <div class="pub__links">
+              <!-- Add the journal link once the DOI is live:
+              <a href="https://doi.org/10.1093/bioinformatics/XXXX" target="_blank" rel="noopener">Bioinformatics</a> -->
               <a
                 href="https://arxiv.org/abs/2607.04527"
                 target="_blank"
                 rel="noopener"
                 >arXiv:2607.04527</a
+              >
+              <a
+                href="https://bioconductor.org/packages/causalASCEND"
+                target="_blank"
+                rel="noopener"
+                >R package (Bioconductor)</a
               >
             </div>
           </article>
@@ -444,21 +575,77 @@
           </article>
         </section>
 
+        <!-- ============================== PROJECTS ============================== -->
+        <section class="sec reveal" id="projects">
+          <div class="sec__label">05 — Projects</div>
+          <h2>Ongoing research and side projects</h2>
+          <div class="grid-2">
+            <div class="card">
+              <p class="card__meta">PhD research · ongoing</p>
+              <h3>OCCC: Order-Consistent Causal Clustering</h3>
+              <p>
+                Groups variables by their causal role to produce
+                <em>provably valid</em> causal abstractions. I proved the exact
+                problem <span class="card__stat">NP-complete</span> and am
+                building a tractable, order-constrained version.
+              </p>
+            </div>
+            <div class="card">
+              <p class="card__meta">Independent research · 2026</p>
+              <h3>Does attention recover causal structure?</h3>
+              <p>
+                I built a Transformer from scratch and ran controlled experiments
+                to test whether attention learns causal structure. It recovered
+                causal dependencies with
+                <span class="card__stat">0.848 AUROC</span>.
+              </p>
+            </div>
+            <div class="card">
+              <p class="card__meta">Independent research · 2026</p>
+              <h3>Causal lead-lag in ETF returns</h3>
+              <p>
+                A walk-forward causal time-series pipeline on
+                <span class="card__stat">14 US ETFs</span> (2010–2025), testing
+                which markets lead and which follow without look-ahead bias.
+              </p>
+            </div>
+            <div class="card">
+              <p class="card__meta">Hackathon · Python · 2025</p>
+              <h3>HackVHS: multi-agent RAG system</h3>
+              <p>
+                A retrieval-augmented agent grounded in WHO data that gives
+                tailored, evidence-based answers, with several agents working
+                together to profile users and track how their opinions shift.
+                <span class="card__stat">Winner, Best Use of Fetch.ai Tech</span>.
+              </p>
+            </div>
+          </div>
+        </section>
+
         <!-- ============================== TEACHING ============================== -->
         <section class="sec reveal" id="teaching">
-          <div class="sec__label">04 — Teaching</div>
+          <div class="sec__label">06 — Teaching</div>
           <h2>I teach as much as I research.</h2>
           <div class="prose" style="margin-bottom: 1.4rem">
             <p>
-              Machine learning, mathematics and computer science, from
-              first-year undergraduates to A-level students.
+              Mathematics, data science and computer science, from foundation
+              year to postgraduate level. I teach
+              <strong>210+ students across 7 classes</strong>, many of them from
+              non-technical backgrounds.
             </p>
           </div>
           <ul class="bullets">
             <li>
-              <b>Lecturer, Solent University London</b> (QA Higher Education) —
-              Mathematics for Computer Science and Cyber Security, plus machine
-              learning, for undergraduate cohorts. <em>Jul 2025 – present.</em>
+              <b>Associate Lecturer, QA Higher Education</b> —
+              Foundation Mathematics at <b>Solent University London</b>; Data
+              Science &amp; Analytics and postgraduate AI cover at
+              <b>Northumbria University London</b>; Mathematics for Data
+              Scientists at <b>London Metropolitan University</b>.
+              <em>2025 – present.</em>
+            </li>
+            <li>
+              <b>Graduate Teaching Assistant, King's College London</b> — lead
+              tutorials in Elementary Logic. <em>2026.</em>
             </li>
             <li>
               <b>Scholars Programme tutor, The Brilliant Club</b> — designed and
@@ -470,8 +657,9 @@
               one-to-one exam preparation. <em>2024 – present.</em>
             </li>
             <li>
-              <b>Research &amp; Teaching Assistant, KNUST</b> — calculus,
-              differential equations, scientific and high-performance computing.
+              <b>Research &amp; Teaching Assistant, National Institute for
+              Mathematical Sciences (NIMS), KNUST</b> — supported research and
+              led tutorials in Partial Differential Equations.
               <em>2022–2023.</em>
             </li>
           </ul>
@@ -479,21 +667,30 @@
 
         <!-- ============================== EXPERIENCE ============================== -->
         <section class="sec reveal" id="experience">
-          <div class="sec__label">05 — Experience</div>
+          <div class="sec__label">07 — Experience</div>
           <h2>Timeline</h2>
           <div class="tl">
             <div class="tl__row">
               <div>
-                <div class="tl__role">Lecturer</div>
+                <div class="tl__role">Associate Lecturer</div>
                 <div class="tl__org">
-                  Solent University, London (QA Higher Education)
+                  QA Higher Education, London
                 </div>
                 <div class="tl__note">
-                  Mathematics for Computer Science &amp; Cyber Security, and
-                  machine learning — alongside doctoral research.
+                  Solent University London, Northumbria University London and
+                  London Metropolitan University: mathematics, data science and
+                  AI, alongside doctoral research.
                 </div>
               </div>
               <div class="tl__date">Jul 2025 — present</div>
+            </div>
+            <div class="tl__row">
+              <div>
+                <div class="tl__role">Graduate Teaching Assistant</div>
+                <div class="tl__org">King's College London</div>
+                <div class="tl__note">Tutorials in Elementary Logic.</div>
+              </div>
+              <div class="tl__date">2026</div>
             </div>
             <div class="tl__row">
               <div>
@@ -522,13 +719,27 @@
             <div class="tl__row">
               <div>
                 <div class="tl__role">Research &amp; Teaching Assistant</div>
-                <div class="tl__org">KNUST, Ghana</div>
+                <div class="tl__org">
+                  National Institute for Mathematical Sciences (NIMS), KNUST,
+                  Ghana
+                </div>
                 <div class="tl__note">
-                  Calculus, differential equations, scientific &amp;
-                  high-performance computing.
+                  Supported research and led tutorials in Partial Differential
+                  Equations.
                 </div>
               </div>
               <div class="tl__date">Nov 2022 — Oct 2023</div>
+            </div>
+            <div class="tl__row">
+              <div>
+                <div class="tl__role">Software Developer Intern</div>
+                <div class="tl__org">Versified Technology, Ghana</div>
+                <div class="tl__note">
+                  Built client software and websites with Python and
+                  PostgreSQL.
+                </div>
+              </div>
+              <div class="tl__date">2022</div>
             </div>
             <div class="tl__row">
               <div>
@@ -546,15 +757,21 @@
 
         <!-- ============================== HONOURS ============================== -->
         <section class="sec reveal" id="honours">
-          <div class="sec__label">06 — Honours &amp; service</div>
+          <div class="sec__label">08 — Honours &amp; service</div>
           <h2>Awards, review &amp; community</h2>
 
           <p class="subhead">Awards</p>
           <ul class="bullets">
             <li>
-              <b>3rd place, Fetch.ai Hackathon</b> (Moderna × Imperial I-X), Dec
-              2024 — built the retrieval-augmented agent for a data-driven
-              vaccine-hesitancy tool.
+              <b>5th of 25 teams, G-Research Quant Challenge</b>, Cambridge,
+              2026.
+            </li>
+            <li>
+              <b>Winner, Best Use of Fetch.ai Tech</b>, and 2nd runner-up
+              overall, Fetch.ai Hackathon (Moderna × Imperial I-X), 2025 — built the
+              retrieval-augmented agent behind
+              <a href="#projects">HackVHS</a>, a data-driven vaccine-hesitancy
+              tool.
             </li>
             <li>
               <b>13th place, Deep Learning Indaba 2023</b> — ML for Genomics
@@ -588,7 +805,8 @@
           <ul class="bullets">
             <li>
               <b>Co-organiser, KCL Distributed AI research seminars</b> —
-              running the group's biweekly seminar series since Nov 2024.
+              coordinated invited speakers and talks for the department's
+              research seminar series, 2025–2026.
             </li>
             <li>
               <b>Aligned Doctoral Student, UKRI CDT in Safe &amp; Trusted AI</b>
@@ -598,13 +816,11 @@
             <li>
               <b>Mentor, Black Code Foundation</b> — training and mentoring web
               developers, 2022.
-            </li><li>
-              <b>Youth Engagement Center Advisory Board Member</b> — Advised and organised youth centered entrepreneural and 
-              skills developments seminars with funding from UNICEF
             </li>
             <li>
-              <b>Mentor, Black Code Foundation</b> — training and mentoring web
-              developers, 2022.
+              <b>Advisory Board Member, Youth Engagement Center</b> — advised on
+              and organised youth-centred entrepreneurship and skills-development
+              seminars, funded by UNICEF.
             </li>
             <li>
               <b>Mathematics teaching volunteer</b> — Ayeduase government
@@ -620,21 +836,22 @@
 
         <!-- ============================== BEYOND ============================== -->
         <section class="sec reveal" id="beyond">
-          <div class="sec__label">07 — Beyond research</div>
+          <div class="sec__label">09 — Beyond research</div>
           <h2>Off the clock</h2>
           <div class="prose">
             <p>
               I'm a Christian and host a solo podcast,
               <a href="https://bit.ly/pc-listen" target="_blank" rel="noopener"
                 >Personal Christianity</a
-              >. I am a creative: write poetry, love arts and compose music.
+              >. I'm also a creative: I write poetry, love the arts and compose
+              music.
             </p>
           </div>
         </section>
 
         <!-- ============================== CONTACT ============================== -->
         <section class="sec reveal contact" id="contact">
-          <div class="sec__label">08 — Contact</div>
+          <div class="sec__label">10 — Contact</div>
           <h2>
             Open to <em>quant research</em> roles and research collaborations.
           </h2>
@@ -843,6 +1060,20 @@
               if (e.target.closest("a")) rail.classList.remove("is-open");
             });
         }
+
+        /* ---- copy install snippet ---- */
+        document.querySelectorAll(".code__copy").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            var code = btn.parentNode.querySelector("code");
+            if (!code || !navigator.clipboard) return;
+            navigator.clipboard.writeText(code.textContent).then(function () {
+              btn.textContent = "Copied";
+              setTimeout(function () {
+                btn.textContent = "Copy";
+              }, 1600);
+            });
+          });
+        });
 
         document.getElementById("year").textContent =
           "© " + new Date().getFullYear();
